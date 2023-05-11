@@ -1,1 +1,3 @@
 hello sidebar
+
+[home](home)
